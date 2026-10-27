@@ -3,7 +3,7 @@ export const SITE = {
   shortName: "RJ",
   title: "UI Developer",
   location: "Hyderabad",
-  eyebrow: "UI Developer · QA automation · Hyderabad",
+  eyebrow: "UI Developer · AI agentic | agentic workflows | full stack · Hyderabad",
   handle: "IamFishR",
   email: "thisisganesh353@gmail.com",
   avatar: "/avatar.jpg",
@@ -14,7 +14,7 @@ export const SITE = {
     "On my own time I build tools I actually use. QA Studio Pro is a Chrome extension that records and replays browser flows and exports them to Playwright, and it's where most of my QA automation work happens. InFlow and MindfulWork are Android apps on Google Play, and Local Dev Environment is a Windows app on the Microsoft Store. There are also Fitbit clock faces and a few smaller experiments. Each product below says where it stands: live, on GitHub, or still in progress.",
   ],
   facts: [
-    { label: "Role", value: "UI Developer · QA automation" },
+    { label: "Role", value: "UI Developer · AI agentic | agentic workflows | full stack" },
     { label: "Experience", value: "5+ years" },
     { label: "Currently", value: "LQpay / Liquid Payments" },
     { label: "Based", value: "Hyderabad" },
