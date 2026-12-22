@@ -35,12 +35,21 @@ export default function HomePage() {
         <p className="mt-7 max-w-xl text-lg leading-relaxed text-[var(--muted)]">
           {SITE.tagline}
         </p>
-        <div className="mt-10 flex flex-wrap gap-x-6 gap-y-3 text-sm">
+        <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm">
           <a
             href="#work"
             className="text-[var(--foreground)] underline-offset-4 hover:text-[var(--accent)] hover:underline"
           >
             See products
+          </a>
+          <a
+            href={SITE.links.resume}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-11 items-center gap-1 text-[var(--muted)] hover:text-[var(--foreground)]"
+          >
+            Resume
+            <ArrowUpRight className="h-3.5 w-3.5" aria-hidden />
           </a>
           <a
             href={SITE.links.github}

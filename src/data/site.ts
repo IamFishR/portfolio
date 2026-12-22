@@ -27,6 +27,8 @@ export const SITE = {
     x: "https://x.com/after_myth",
     nomads: "https://nomads.com/@thisisfish",
     email: "mailto:thisisganesh353@gmail.com",
+    resume:
+      "https://drive.google.com/file/d/1dAIQFYL4vGJA_KsSdHaZe8prw9sKQ8KH/view",
   },
   experience: [
     {
